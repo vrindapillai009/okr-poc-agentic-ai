@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv*
+venv*
+
+# Environment
+.env
+.env.*
+
+# Generated data
+Data/*.pptx
+Data/*.json
+Data/*.txt
+Data/~$*.pptx
+
+# IDE
+.vscode/
+.idea/
+!.env.example
